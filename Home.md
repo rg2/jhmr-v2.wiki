@@ -1,5 +1,7 @@
 # JHMR-v2 Wiki
 
+[link to test?](./Test)
+
 ## Introduction
 
 ## Walkthrough
