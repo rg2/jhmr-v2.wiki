@@ -7,7 +7,7 @@ TODO: introduce the walkthrough.
   1. Obtaining the library and tools
   2. Preoperative planning
       1. [DICOM conversion and resampling](Walkthrough-dicom-conversion)
-      2. Volume cropping
+      2. [Volume cropping](Walkthrough:-Volume-Cropping)
       3. Bone segmentation
       4. Mesh creation
       5. PAO planning and fragment creation
