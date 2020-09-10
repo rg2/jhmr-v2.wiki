@@ -1,1 +1,34 @@
-Welcome to the jhmr-v2 wiki!
+# JHMR-v2 Wiki
+
+## Introduction
+
+## Walkthrough
+TODO: introduce the walkthrough.
+  1. Obtaining the library and tools
+  2. Preoperative planning
+      1. [DICOM conversion and resampling](walkthrough/dicom_conversion/Home.md)
+      2. Volume cropping
+      3. Bone segmentation
+      4. Mesh creation
+      5. PAO planning and fragment creation
+  3. Simulated data
+      1. Random PAO fragment and femur movements
+      2. Volumetric modeling of PAO fragment and femur poses
+      3. Insertion of screws and K-wires and volumetric modeling
+      4. Fluoroscopy
+  4. Intraoperative 3D/3D registration
+      1. Point cloud to surface registration
+  5. Intraoperative 2D/3D (fluoroscopy/CT) registration
+      1. Single-view pelvis registration
+      2. Multiple-view pelvis/femur/PAO fragment registration
+
+TODO: link to walkthrough data page.
+
+## Compiling the Library and Applications
+
+## Code/Programs for Related Publications
+TODO: introduce
+  * TBME
+  * IPCAI/IJCARS
+  * PMB
+  * SPIE MI/CAOS
