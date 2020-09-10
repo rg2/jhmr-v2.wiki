@@ -7,10 +7,10 @@ TODO: introduce the walkthrough.
   1. Obtaining the library and tools
   2. Preoperative planning
       1. [[DICOM conversion and resampling|Walkthrough:-DICOM-Conversion]]
-      2. [Volume cropping](Walkthrough:-Volume-Cropping)
-      3. Bone segmentation
-      4. Mesh creation
-      5. PAO planning and fragment creation
+      2. [[Volume cropping|Walkthrough:-Volume-Cropping]]
+      3. [[Bone segmentation|Walkthrough:-Bone-Segmentation]]
+      4. [[Mesh creation|Walkthrough:-Mesh-Creation]]
+      5. [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
   3. Simulated data
       1. Random PAO fragment and femur movements
       2. Volumetric modeling of PAO fragment and femur poses
