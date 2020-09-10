@@ -1,5 +1,7 @@
 # JHMR-v2 Wiki
 
+**WIKI IS STILL UNDER CONSTRUCTION**
+
 ## Introduction
 
 ## Walkthrough
