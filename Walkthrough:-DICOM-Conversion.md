@@ -31,8 +31,8 @@ This behavior is shown in [Example 3](#Example-3).
 The `lymph.nii.gz` may be loaded in software such as 3D Slicer and visualized.
 A coronal slice and volume rendering are shown below:
 
-![Example 1 Coronal Slice](example1_slice.png)
-![Example 1 Volume Rendering](example1_vol_render.png)
+![Example 1 Coronal Slice](walkthrough/dicom_conversion/example1_slice.png)
+![Example 1 Volume Rendering](walkthrough/dicom_conversion/example1_vol_render.png)
 
 The `lymph.nii.gz` file is also used in examples for the following tools:
 * [Volume cropping](../crop_vol)
@@ -51,8 +51,8 @@ unzip 0522c0012.zip -d 0522c0012
 In order to illustrate an incorrect handling of non-uniform slice spacing, import the DICOM series directly into 3D Slicer (version 4.10.2) using the "DCM" module.
 A sagittal slice view and volume rendering of the bone is shown below:
 
-![Example 2 Incorrect Sagittal Slice](example2_bad_slice.png)
-![Example 2 Incorrect Volume Rendering](example2_bad_vol_render.png)
+![Example 2 Incorrect Sagittal Slice](walkthrough/dicom_conversion/example2_bad_slice.png)
+![Example 2 Incorrect Volume Rendering](walkthrough/dicom_conversion/example2_bad_vol_render.png)
 
 This anatomy appears "stretched" in the inferior/superior direction as a result of using a constant slice-spacing when the spacing is not actually constant.
 
@@ -64,8 +64,8 @@ Note that the volume files formats used in medical imaging all assume constant s
 After loading `head.nii.gz` into 3D Slicer, the sagittal slice view and volume rendering now show anatomy with a reasonable appearance:
 A sagittal slice view and volume rendering of the bone is shown below:
 
-![Example 2 Good Sagittal Slice](example2_good_slice.png)
-![Example 2 Good Volume Rendering](example2_good_vol_render.png)
+![Example 2 Good Sagittal Slice](walkthrough/dicom_conversion/example2_good_slice.png)
+![Example 2 Good Volume Rendering](walkthrough/dicom_conversion/example2_good_vol_render.png)
 
 The artifacts on the superior aspect of the skull are caused by large slice spacings in that region.
 The Slicer DICOM code may have used the larger spacing between the first two slices as a constant slice spacing in the entire series, which would explain why the anatomy becomes elongated when Slicer directly imports the DICOM.
@@ -108,5 +108,5 @@ The `example3_resampled` directory should be populated with the following three 
 The specification of `--iso 1` indicates that each input DICOM series will be output to have 1 mm isotropic pixel spacings.
 The below slice and volume rendering views are obtained after loading `Pelvic-Ref-007_00.nii.gz` into 3D Slicer:
 
-![Example 2 Good Sagittal Slice](example3_slice.png)
-![Example 2 Good Volume Rendering](example3_vol_render.png)
+![Example 2 Good Sagittal Slice](walkthrough/dicom_conversion/example3_slice.png)
+![Example 2 Good Volume Rendering](walkthrough/dicom_conversion/example3_vol_render.png)
