@@ -35,6 +35,15 @@ Walkthrough Outline:
 # Frequently Asked Questions (FAQ)
 Help generate this section by asking some questions via the repository [issues page](../issues), [email](mailto:grupp@jhu.edu), or [twitter](https://twitter.com/robgrupp)!
 
+1. Are there pre-compiled binaries for Windows/Mac/Linux?
+    - Not yet! Once these are available they will be posted on the repository page under [releases](../releases). Stay tuned.
+2. How do I select a specific GPU (or OpenCL device) to use on a system with several GPUs (OpenCL devices) available?
+    - TODO: explain.
+3. Is it possible to run on a system that does not have a GPU or a less-capable GPU (e.g. a server)?
+    - Yes! TODO: explain.
+4. My program crashed with some strange OpenCL error message - what happened?
+    - TODO: explain.
+
 # Code and Programs for Related Publications
 TODO: introduce
   * TBME
