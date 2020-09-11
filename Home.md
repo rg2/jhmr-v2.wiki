@@ -3,10 +3,10 @@
 1. [Introduction](#introduction)
 2. [Walkthrough](#walkthrough)
 
-## Introduction
+# Introduction
 TODO 
 
-## Walkthrough
+# Walkthrough
 This section outlines a walkthrough, or tutorial, of the basic functionality of the JHMR software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
 All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), data derived by processing the data available online, simulating new data, or some combination therein.
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
@@ -30,9 +30,9 @@ Walkthrough Outline:
       1. [[Single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
       2. [[Multiple-view pelvis/femur/PAO fragment registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 
-## Compiling the Library and Applications
+# Compiling the Library and Applications
 
-## Code/Programs for Related Publications
+# Code/Programs for Related Publications
 TODO: introduce
   * TBME
   * IPCAI/IJCARS
