@@ -2,7 +2,8 @@
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Walkthrough](#walkthrough)
-3. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
+3. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-(faq))
+4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
 TODO 
@@ -30,6 +31,9 @@ Walkthrough Outline:
   5. Intraoperative 2D/3D (fluoroscopy/CT) registration
       1. [[Single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
       2. [[Multiple-view pelvis/femur/PAO fragment registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
+
+# Frequently Asked Questions (FAQ)
+Help generate this section by asking some questions via the repository issues page, email, or twitter!
 
 # Code and Programs for Related Publications
 TODO: introduce
