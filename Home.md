@@ -42,7 +42,9 @@ Help generate this section by asking some questions via the repository [issues p
 3. Is it possible to run on a system that does not have a GPU or a less-capable GPU (e.g. a server)?
     - Yes! TODO: explain.
 4. My program crashed with some strange OpenCL error message - what happened?
-    - TODO: explain.
+    - This usually occurs when there are insufficient resources, such as memory, on the OpenCL device. The exact reason depends on the processing involved, but typically adjusting the parameters that effect the amount of memory required may resolve the issue. For example, lowering the population sizes for the CMA-ES or Differential Evolution registration strategies will reduce the number of DRRs created during each optimization iteration, and therefore reduce the memory footprint. This may also occur if your code chains together OpenCL ray casters and similarity metrics, but different contexts or command queues are used for each object.
+5. Why did you choose OpenCL for GPU computations instead of CUDA?
+    - TODO: explain
 
 # Code and Programs for Related Publications
 TODO: introduce
