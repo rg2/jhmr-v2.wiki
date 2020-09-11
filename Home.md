@@ -2,6 +2,7 @@
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Walkthrough](#walkthrough)
+3. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
 TODO 
@@ -12,7 +13,7 @@ All data used in the workflow is either obtained from freely available online so
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
 
 Walkthrough Outline:
-  1. [[Obtaining the library and tools|Walkthrough:-Obtaining-the-Software]]
+  1. [[Obtaining the tools|Walkthrough:-Obtaining-the-Software]]
   2. Preoperative planning
       1. [[DICOM conversion and resampling|Walkthrough:-DICOM-Conversion]]
       2. [[Volume cropping|Walkthrough:-Volume-Cropping]]
@@ -30,9 +31,7 @@ Walkthrough Outline:
       1. [[Single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
       2. [[Multiple-view pelvis/femur/PAO fragment registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 
-# Compiling the Library and Applications
-
-# Code/Programs for Related Publications
+# Code and Programs for Related Publications
 TODO: introduce
   * TBME
   * IPCAI/IJCARS
