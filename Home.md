@@ -38,7 +38,7 @@ Help generate this section by asking some questions via the repository [issues p
 1. Are there pre-compiled binaries for Windows/Mac/Linux?
     - Not yet! Once these are available they will be posted on the repository page under [releases](../releases). Stay tuned.
 2. How do I select a specific GPU (or OpenCL device) to use on a system with several GPUs (OpenCL devices) available?
-    - This may be accomplished by setting the desired device ID with the `--ocl-id` flag or through the use of environment variables (e.g. `CUDA_`). See [[this page|Processing-Backends]] for further information.
+    - This may be accomplished by setting the desired device ID with the `--ocl-id` flag or through the use of environment variables (e.g. `CUDA_VISIBLE_DEVICES`). See [[this page|Processing-Backends]] for further information.
 3. Is it possible to run on a system that does not have a GPU or a less-capable GPU (e.g. a server)?
     - Yes! Select the CPU backend by passing `--backend cpu` or use the OpenCL backend with a compatible CPU device (e.g. something like `--backend ocl --ocl-id "Intel(R)Core(TM)i7-4850HQCPU@2.30GHz"`. Tools that do not provide a backend flag only perform CPU processing. See [[this page|Processing-Backends]] for further information.
 4. My program crashed with some strange OpenCL error message - what happened?
