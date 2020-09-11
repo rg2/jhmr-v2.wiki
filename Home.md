@@ -33,7 +33,7 @@ Walkthrough Outline:
       2. [[Multiple-view pelvis/femur/PAO fragment registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 
 # Frequently Asked Questions (FAQ)
-Help generate this section by asking some questions via the repository issues page, email, or twitter!
+Help generate this section by asking some questions via the repository [issues page](../issues), [email](mailto:grupp@jhu.edu), or [twitter](https://twitter.com/robgrupp)!
 
 # Code and Programs for Related Publications
 TODO: introduce
