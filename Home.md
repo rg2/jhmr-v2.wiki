@@ -2,7 +2,7 @@
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Walkthrough](#walkthrough)
-3. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-(faq))
+3. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
