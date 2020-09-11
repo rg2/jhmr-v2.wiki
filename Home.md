@@ -13,7 +13,7 @@ All data used in the workflow is either obtained from freely available online so
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
 
 Walkthrough Outline:
-  1. [[Obtaining the tools|Walkthrough:-Obtaining-the-Software]]
+  1. [[Obtaining the tools|Walkthrough:-Obtaining-the-Tools]]
   2. Preoperative planning
       1. [[DICOM conversion and resampling|Walkthrough:-DICOM-Conversion]]
       2. [[Volume cropping|Walkthrough:-Volume-Cropping]]
