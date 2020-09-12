@@ -18,6 +18,8 @@
 * [pao_cuts_seg.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg.nii.gz)
 * [pao_cut_defs_batch_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs_batch_000.h5)
 * [pao_cuts_seg_batch_000.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg_batch_000.nii.gz)
+* [test_pao_frag_0.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_frag_0.h5)
+* [test_pao_femur_0.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_femur_0.h5)
 
 # References
 * TCIA
