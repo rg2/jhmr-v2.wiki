@@ -28,6 +28,12 @@
 * [pelvis_left_insertion_labels.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pelvis_left_insertion_labels.nii.gz)
 * [pao_vol_with_kwire.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pao_vol_with_kwire.nii.gz)
 * [pao_vol_with_screws.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pao_vol_with_screws.nii.gz)
+* TODO fluoro data here
+* [pelvis_preop_lands.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_preop_lands.fcsv)
+* [pelvis_intraop_lands.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_lands.fcsv)
+* [pelvis_intraop_point_cloud.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_point_cloud.fcsv)
+* [pelvis_regi.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/point_cloud_to_surface_regi/pelvis_regi.h5)
+* [pelvis_intraop_point_cloud_regi.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_point_cloud_regi.fcsv)
 
 # References
 * All of the non-derived data in the walkthrough was obtained from [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net):
