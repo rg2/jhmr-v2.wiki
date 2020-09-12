@@ -1,4 +1,7 @@
 # Walkthrough Files
+A list of download links for the files created as a result of following the walkthrough is shown below.
+The files are listed in an order that approximately follows the walkthrough steps.
+Some of these files may differ from the files created independently on your machine due to various factors, such as random sampling used to create the data, changes in the software, and platform differences.
 * The following files created by [[resampling DICOM|Walkthrough:-DICOM-Conversion]] are not currently due to file size limits on GitHub wiki:
   * `lymph.nii.gz`
   * `head.nii.gz`
