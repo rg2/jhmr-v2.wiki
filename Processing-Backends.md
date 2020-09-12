@@ -42,5 +42,13 @@ For example running the `nvidia-smi` command on a system with 3 GPUs may output 
 |  No running processes found                                                 |
 +-----------------------------------------------------------------------------+
 ```
+The above output indicates that there are three GPUs on the system, each with 6 GB of total memory, and no GPU is in use.
+However, let's suppose that GPUs 0 and 1 were actually in use and 2 was free.
+We could therefore set the `CUDA_VISIBLE_DEVICES` environment variable to `2` and then run our command.
+For example, in bash shell:
+```
+export CUDA_VISIBLE_DEVICES=2
+jhmr-hip-surg-pelvis-single-view-regi-2d-3d <other program arguments and flags>
+```
 
 ## Other Devices (Including NVIDIA)
