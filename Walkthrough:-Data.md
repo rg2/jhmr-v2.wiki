@@ -13,7 +13,9 @@
 * [pelvis_sur.ply](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/mesh_creation/pelvis_sur.ply): Surface mesh of the pelvis created using `pelvis_seg.nii.gz `
   * Created in [[mesh creation|Walkthrough:-Mesh-Creation]]
 * [pelvis_app_lands.fcsv](walkthrough/pao_planning/pelvis_app_lands.fcsv): Landmarks used to define the anterior pelvic plane (APP) of the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
-* [pao_cut_lands.fcsv](walkthrough/pao_planning/pao_cut_lands.fcsv): Landmarks used to define a PAO plan for the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
+* [pao_cut_lands.fcsv](walkthrough/pao_planning/pao_cut_lands.fcsv): Landmarks used to define bilateral PAO plans for the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
+* [pao_cut_defs.h5](TODO)
+* [pao_cut_defs_batch_000.h5](TODO)
 
 # References
 * TCIA
