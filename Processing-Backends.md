@@ -78,3 +78,15 @@ For example, a portion of the help message for the `jhmr-hip-surg-pelvis-single-
 
 ...
 ```
+The following command will use the integrated Intel GPU:
+```
+jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id IrisPro <other program arguments and flags>
+```
+The following command will use the discrete NVIDIA GPU:
+```
+jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id GeForceGT750M <other program arguments and flags>
+```
+The following command will use the CPU, but using the OpenCL backend not the generic CPU backend:
+```
+jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id "Intel(R)Core(TM)i7-4850HQCPU@2.30GHz" <other program arguments and flags>
+```
