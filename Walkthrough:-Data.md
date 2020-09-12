@@ -1,9 +1,10 @@
 # Walkthrough Files
-* `lymph.nii.gz`
-* `head.nii.gz`
-* `0522c0012_00.nii.gz`
-* `ABD_LYMPH_001_00.nii.gz`
-* `Pelvic-Ref-007_00.nii.gz`
+* The following files created by [[resampling DICOM|Walkthrough:-DICOM-Conversion]] are not currently due to file size limits on GitHub wiki:
+  * `lymph.nii.gz`
+  * `head.nii.gz`
+  * `0522c0012_00.nii.gz`
+  * `ABD_LYMPH_001_00.nii.gz`
+  * `Pelvic-Ref-007_00.nii.gz`
 * [R.acsv](walkthrough/volume_cropping/R.acsv): Region of interest (ROI) file for the pelvis in `lymph.nii.gz`
   * Created and used in [[volume cropping|Walkthrough:-Volume-Cropping]]
 * [pelvis.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz): Cropped version of `lymph.nii.gz` about the pelvis using [R.acsv](walkthrough/volume_cropping/R.acsv).
