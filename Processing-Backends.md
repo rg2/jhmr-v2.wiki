@@ -52,3 +52,29 @@ jhmr-hip-surg-pelvis-single-view-regi-2d-3d <other program arguments and flags>
 ```
 
 ## Other Devices (Including NVIDIA)
+A specific device may also be set by passing an identifier string using the `ocl-id` flag.
+Towards the end of each program's help message prints a list of valid identifier strings.
+For example, a portion of the help message for the `jhmr-hip-surg-pelvis-single-view-regi-2d-3d` program running on a Late 2013 MacBook Pro is listed below:
+```
+...
+
+--ocl-id         Specify the OpenCL device to use with a unique identifier string - the available device ID strings may 
+                 be obtained with the help print-out. The default behavior is to use the default device specified by the
+                  boost::compute library, which may not be constant (e.g. it may vary depending on system resources, etc
+                 .). (default: "" )
+--backend        Specify the compute backend to use. Valid backends are: "ocl", "cpu". See the epilogue of this help me-
+                 ssage for descriptions of each backend. (default: "ocl" )
+
+...
+
+3 Available OpenCL Devices (#: ID, Vender, Name):
+  1. GeForceGT750M, NVIDIA, GeForce GT 750M
+  2. Intel(R)Core(TM)i7-4850HQCPU@2.30GHz, Intel, Intel(R) Core(TM) i7-4850HQ CPU @ 2.30GHz
+  3. IrisPro, Intel, Iris Pro
+
+2 compute backends are available:
+  1. ocl: OpenCL processing, usually GPU, but could be CPU.
+  2. cpu: Standard CPU processing, potentially using TBB.
+
+...
+```
