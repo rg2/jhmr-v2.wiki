@@ -2,7 +2,7 @@
 The [`jhmr-convert-dicom`](../../apps/image_io/convert_resample_dicom) program provides some functionality for converting a collection of DICOM series into volume file formats, such as NIFTI (.nii, .nii.gz), MHD (.mhd,.mha), or NRRD (.nrrd).
 Optionally, the data may also be resampled to user-specified pixel spacings.
 
-## Example 1
+## Example 1: Resampling A Single CT Series
 First download a DICOM series from the "Lymph Nodes" dataset available on The Cancer Imaging Archive (TCIA).
 The `curl` command (usually included with most MacOS installations) for this is:
 ```
@@ -25,7 +25,7 @@ jhmr-convert-dicom ABD_LYMPH_001 lymph.nii.gz --one
 The first positional argument is the directory containing the collection of DICOM files and the second positional argument is the name of the output volume file.
 The `--one` flag indicates that the input directory should only contain a single DICOM series and only one output volume file will be created.
 The default behavior of this tool is to recursively scan the input directory for all DICOM series and convert each series to a volume file named with a prefix according to the second argument.
-This behavior is shown in [Example 3](#Example-3).
+This behavior is shown in [Example 3](#example-3:-resampling-a-collection-of-series).
 
 The `lymph.nii.gz` may be loaded in software such as 3D Slicer and visualized.
 A coronal slice and volume rendering are shown below:
@@ -35,7 +35,7 @@ A coronal slice and volume rendering are shown below:
 
 The `lymph.nii.gz` file will be used in the next section on [[volume cropping|Walkthrough:-Volume-Cropping]] and the cropped volume ([pelvis.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz)) will be used extensively throughout the walkthrough.
 
-## Example 2
+## Example 2: Resampling a CT Series with Non-Constant Slice Spacings
 This example will highlight an instance of non-uniform out-of-plane slice spacing.
 We will once again retrieve a DICOM series from TCIA, but this time from the "Head-Neck Cetuximab" dataset:
 ```
@@ -67,7 +67,7 @@ A sagittal slice view and volume rendering of the bone is shown below:
 The artifacts on the superior aspect of the skull are caused by large slice spacings in that region.
 The Slicer DICOM code may have used the larger spacing between the first two slices as a constant slice spacing in the entire series, which would explain why the anatomy becomes elongated when Slicer directly imports the DICOM.
 
-## Example 3
+## Example 3: Resampling a Collection of Series
 This example demonstrates the ability of the tool to recursively scan a directory for multiple DICOM series and convert each to a volume file.
 
 First, create a new directory and move the DICOM files from the previous two examples directly into this directory:
