@@ -1,7 +1,7 @@
 # DICOM Conversion and Resampling
 Most medical imaging scans are stored in the Digital Imaging and Communications in Medicine (DICOM) format.
 Although the DICOM format contains a great deal of metadata in addition to the image intensity data, it is often easier to perform processing tasks using simpler file formats and foregoing the complexity of the DICOM format.
-The [`jhmr-convert-dicom`](../../apps/image_io/convert_resample_dicom) program provides some functionality for converting a collection of DICOM series into volume file formats, such as NIFTI (.nii, .nii.gz), MHD (.mhd,.mha), or NRRD (.nrrd).
+The [`jhmr-convert-dicom`](../apps/image_io/convert_resample_dicom) program provides some functionality for converting a collection of DICOM series into volume file formats, such as NIFTI (.nii, .nii.gz), MHD (.mhd,.mha), or NRRD (.nrrd).
 Optionally, the data may also be resampled to user-specified pixel spacings.
 
 ## Example 1: Resampling A Single CT Series
