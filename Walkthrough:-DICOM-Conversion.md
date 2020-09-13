@@ -25,7 +25,7 @@ jhmr-convert-dicom ABD_LYMPH_001 lymph.nii.gz --one
 The first positional argument is the directory containing the collection of DICOM files and the second positional argument is the name of the output volume file.
 The `--one` flag indicates that the input directory should only contain a single DICOM series and only one output volume file will be created.
 The default behavior of this tool is to recursively scan the input directory for all DICOM series and convert each series to a volume file named with a prefix according to the second argument.
-This behavior is shown in [Example 3](#example-3:-resampling-a-collection-of-series).
+This behavior is shown in [Example 3](#example-3-resampling-a-collection-of-series).
 
 The `lymph.nii.gz` may be loaded in software such as 3D Slicer and visualized.
 A coronal slice and volume rendering are shown below:
