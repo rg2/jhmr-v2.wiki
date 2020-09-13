@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[FAQ|Home#frequently-asked-questions-faq]]
 * [[Walkthrough|Home#walkthrough]]
   1. [[Obtaining the Tools|Walkthrough:-Obtaining-the-Tools]]
     2. Preoperative
@@ -17,4 +18,3 @@
     5. 2D/3D Registration
         1. [[Single-View Pelvis|Walkthrough:-Single-View-Pelvis-Registration]]
         2. [[Multi-View, Multi-Object|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
-* [[FAQ|Home#frequently-asked-questions-faq]]
