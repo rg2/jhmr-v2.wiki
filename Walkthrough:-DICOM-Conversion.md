@@ -1,7 +1,6 @@
 # DICOM Conversion and Resampling
-This program provides some functionality for converting a collection of DICOM series into volume file formats, such as NIFTI (.nii, .nii.gz), MHD (.mhd,.mha), or NRRD (.nrrd).
+The [`jhmr-convert-dicom`](../../apps/image_io/convert_resample_dicom) program provides some functionality for converting a collection of DICOM series into volume file formats, such as NIFTI (.nii, .nii.gz), MHD (.mhd,.mha), or NRRD (.nrrd).
 Optionally, the data may also be resampled to user-specified pixel spacings.
-Pass `-h` or `--help` to print out a detailed usage description.
 
 ## Example 1
 First download a DICOM series from the "Lymph Nodes" dataset available on The Cancer Imaging Archive (TCIA).
@@ -34,9 +33,7 @@ A coronal slice and volume rendering are shown below:
 ![Example 1 Coronal Slice](walkthrough/dicom_conversion/example1_slice.png)
 ![Example 1 Volume Rendering](walkthrough/dicom_conversion/example1_vol_render.png)
 
-The `lymph.nii.gz` file is also used in examples for the following tools:
-* [Volume cropping](../crop_vol)
-* [Mesh creation](../../mesh/create_mesh) (uses the cropped volume)
+The `lymph.nii.gz` file will be used in the next section on [[volume cropping|Walkthrough:-Volume-Cropping]] and the cropped volume ([pelvis.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz)) will be used extensively throughout the walkthrough.
 
 ## Example 2
 This example will highlight an instance of non-uniform out-of-plane slice spacing.
@@ -110,3 +107,5 @@ The below slice and volume rendering views are obtained after loading `Pelvic-Re
 
 ![Example 2 Good Sagittal Slice](walkthrough/dicom_conversion/example3_slice.png)
 ![Example 2 Good Volume Rendering](walkthrough/dicom_conversion/example3_vol_render.png)
+
+The `Pelvic-Ref-007_00.nii.gz` volume will be used in an example for [[creating simulated fluoroscopy|Walkthrough:-Simulated-Fluoroscopy]].
