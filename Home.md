@@ -8,8 +8,6 @@
 # Introduction
 TODO
 
-Test this link: [[test|walkthrough/Test]] or <a href="./walkthrough/Test">test</a>
-
 # Walkthrough
 This section outlines a walkthrough, or tutorial, of the basic functionality of the JHMR software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
 All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), data derived by processing the data available online, simulating new data, or some combination therein.
