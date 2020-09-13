@@ -6,7 +6,9 @@
 4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
-TODO 
+TODO
+
+Test this link: [[test|walkthrough/Test]] or <a href="walkthrough/Test">test</a>
 
 # Walkthrough
 This section outlines a walkthrough, or tutorial, of the basic functionality of the JHMR software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
