@@ -45,6 +45,8 @@ Help generate this section by asking some questions via the repository [issues p
     - This usually occurs when there are insufficient resources, such as memory, on the OpenCL device. The exact reason depends on the processing involved, but typically adjusting the parameters that effect the amount of memory required may resolve the issue. For example, lowering the population sizes for the CMA-ES or Differential Evolution registration strategies will reduce the number of DRRs created during each optimization iteration, and therefore reduce the memory footprint. This may also occur if your code chains together OpenCL ray casters and similarity metrics, but different contexts or command queues are used for each object.
 5. Why did you choose OpenCL for GPU computations instead of CUDA?
     - Although CUDA kernels are generally more computationally efficient than their OpenCL counterparts, using OpenCL avoids a lock-in to NVIDIA GPUs. Since most NVIDIA, AMD, and Intel GPUs provide OpenCL support, nearly any hardware setup, ranging from entry-level laptops to state-of-the-art compute clusters, may leverage GPU support. This should enable any interested user to run this software. Support for CUDA, Metal, and Vulkan processing backends is planned for future work.
+6. How do I incorporate this library into my software?
+    - The JHMR library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
 
 # Code and Programs for Related Publications
 TODO: introduce
