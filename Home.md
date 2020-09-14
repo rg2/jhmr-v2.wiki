@@ -70,3 +70,9 @@ Some of these publications are listed below, along with links to any available s
     - Paper: https://doi.org/10.1007/978-3-030-01201-4_17
     - Preprint: https://arxiv.org/abs/1909.10443
     - Source Code: **Coming Soon**
+  * Fiducial-Free 2D/3D Registration for Robot-Assisted Femoroplasty
+    - Published in IEEE Transactions on Medical Robotics and Bionics
+    - Paper: https://doi.org/10.1109/TMRB.2020.3012460
+  * Fiducial-Free 2D/3D Registration of the Proximal Femur for Robot-Assisted Femoroplasty
+    - Published at SPIE Medical Imaging 2020
+    - Paper: https://doi.org/10.1117/12.2550992
