@@ -52,27 +52,27 @@ Help generate this section by asking some questions via the repository [issues p
 The JHMR library and supporting executables have been used for research leading to various publications.
 Some of these publications are listed below, along with links to any available source code.
   1. Automatic Annotation of Hip Anatomy in Fluoroscopy for Robust and Efficient 2D/3D Registration
-    - Published in International Journal of Computer Assisted Radiology and Surgery
-    - Paper: https://doi.org/10.1007/s11548-020-02162-7
-    - Preprint: https://arxiv.org/abs/1911.07042
-    - Source Code: **Coming Soon**
+      - Published in International Journal of Computer Assisted Radiology and Surgery
+      - Paper: https://doi.org/10.1007/s11548-020-02162-7
+      - Preprint: https://arxiv.org/abs/1911.07042
+      - Source Code: **Coming Soon**
   2. Pose Estimation of Periacetabular Osteotomy Fragments with Intraoperative X-Ray Navigation
-    - Published in IEEE Transactions on Biomedical Engineering
-    - Paper: https://doi.org/10.1109/TBME.2019.2915165
-    - Preprint: https://arxiv.org/abs/1903.09339
-    - Source Code: **Coming Soon**
+      - Published in IEEE Transactions on Biomedical Engineering
+      - Paper: https://doi.org/10.1109/TBME.2019.2915165
+      - Preprint: https://arxiv.org/abs/1903.09339
+      - Source Code: **Coming Soon**
   3. Fast and Automatic Periacetabular Osteotomy Fragment Pose Estimation Using Intraoperatively Implanted Fiducials and Single-View Fluoroscopy
-    - Published in Physics in Medicine & Biology
-    - Paper: https://doi.org/10.1088/1361-6560/aba089
-    - Preprint: https://arxiv.org/abs/1910.10187
+      - Published in Physics in Medicine & Biology
+      - Paper: https://doi.org/10.1088/1361-6560/aba089
+      - Preprint: https://arxiv.org/abs/1910.10187
   4. Patch-Based Image Similarity for Intraoperative 2D/3D Pelvis Registration During Periacetabular Osteotomy
-    - Published at MICCAI CLIP Workshop 2018
-    - Paper: https://doi.org/10.1007/978-3-030-01201-4_17
-    - Preprint: https://arxiv.org/abs/1909.10443
-    - Source Code: **Coming Soon**
+      - Published at MICCAI CLIP Workshop 2018
+      - Paper: https://doi.org/10.1007/978-3-030-01201-4_17
+      - Preprint: https://arxiv.org/abs/1909.10443
+      - Source Code: **Coming Soon**
   5. Fiducial-Free 2D/3D Registration for Robot-Assisted Femoroplasty
-    - Published in IEEE Transactions on Medical Robotics and Bionics
-    - Paper: https://doi.org/10.1109/TMRB.2020.3012460
+      - Published in IEEE Transactions on Medical Robotics and Bionics
+      - Paper: https://doi.org/10.1109/TMRB.2020.3012460
   6. Fiducial-Free 2D/3D Registration of the Proximal Femur for Robot-Assisted Femoroplasty
-    - Published at SPIE Medical Imaging 2020
-    - Paper: https://doi.org/10.1117/12.2550992
+      - Published at SPIE Medical Imaging 2020
+      - Paper: https://doi.org/10.1117/12.2550992
