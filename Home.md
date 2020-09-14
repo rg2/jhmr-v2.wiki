@@ -49,8 +49,24 @@ Help generate this section by asking some questions via the repository [issues p
     - The JHMR library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
 
 # Code and Programs for Related Publications
-TODO: introduce
-  * TBME
-  * IPCAI/IJCARS
-  * PMB
-  * SPIE MI/CAOS
+The JHMR library and supporting executables have been used for research leading to various publications.
+Some of these publications are listed below, along with links to any available source code.
+  * Automatic Annotation of Hip Anatomy in Fluoroscopy for Robust and Efficient 2D/3D Registration
+    - Published in International Journal of Computer Assisted Radiology and Surgery
+    - Paper: https://doi.org/10.1007/s11548-020-02162-7
+    - Preprint: https://arxiv.org/abs/1911.07042
+    - Source Code: **Coming Soon**
+  * Pose Estimation of Periacetabular Osteotomy Fragments with Intraoperative X-Ray Navigation
+    - Published in IEEE Transactions on Biomedical Engineering
+    - Paper: https://doi.org/10.1109/TBME.2019.2915165
+    - Preprint: https://arxiv.org/abs/1903.09339
+    - Source Code: **Coming Soon**
+  * Fast and Automatic Periacetabular Osteotomy Fragment Pose Estimation Using Intraoperatively Implanted Fiducials and Single-View Fluoroscopy
+    - Published in Physics in Medicine & Biology
+    - Paper: https://doi.org/10.1088/1361-6560/aba089
+    - Preprint: https://arxiv.org/abs/1910.10187
+  * Patch-Based Image Similarity for Intraoperative 2D/3D Pelvis Registration During Periacetabular Osteotomy
+    - Published at MICCAI CLIP Workshop 2018
+    - Paper: https://doi.org/10.1007/978-3-030-01201-4_17
+    - Preprint: https://arxiv.org/abs/1909.10443
+    - Source Code: **Coming Soon**
