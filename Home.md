@@ -6,7 +6,7 @@
 4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
-This wiki is intended to help people use the xReg repository, ranging from basic usage of the compiled executables, to .
+This wiki is intended to help people use the xReg repository, ranging from basic usage of the compiled executables to more advanced topics, such as using xReg as a library in order to provide new capabilities.
 
 # Walkthrough
 This section outlines a walkthrough, or tutorial, of the basic functionality of the xReg software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
