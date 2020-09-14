@@ -6,10 +6,10 @@
 4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
-This wiki is intended to help people use the JHMR, ranging from basic usage of the compiled executables, to .
+This wiki is intended to help people use the xReg repository, ranging from basic usage of the compiled executables, to .
 
 # Walkthrough
-This section outlines a walkthrough, or tutorial, of the basic functionality of the JHMR software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
+This section outlines a walkthrough, or tutorial, of the basic functionality of the xReg software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
 All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), data derived by processing the data available online, simulating new data, or some combination therein.
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
 
@@ -46,12 +46,12 @@ Help generate this section by asking some questions via the repository [issues p
 5. Why did you choose OpenCL for GPU computations instead of CUDA?
     - Although CUDA kernels are generally more computationally efficient than their OpenCL counterparts, using OpenCL avoids a lock-in to NVIDIA GPUs. Since most NVIDIA, AMD, and Intel GPUs provide OpenCL support, nearly any hardware setup, ranging from entry-level laptops to state-of-the-art compute clusters, may leverage GPU support. This should enable any interested user to run this software. Support for CUDA, Metal, and Vulkan processing backends is planned for future work.
 6. How do I incorporate this library into my software?
-    - The JHMR library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
+    - The xReg library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
 7. I would like to add my own similarity metric (or ray caster, etc.) for 2D/3D registration, what is the best way to do this? 
     - The typical way to accomplish this is to create a new class that inherits from an appropriate CPU or OpenCL base class. Additional information for extending the library is provided [[here|Extending-the-Library]].
 
 # Code and Programs for Related Publications
-The JHMR library and supporting executables have been used for research leading to various publications.
+The xReg library and supporting executables have been used for research leading to various publications.
 Some of these publications are listed below, along with links to any available source code.
   1. Automatic Annotation of Hip Anatomy in Fluoroscopy for Robust and Efficient 2D/3D Registration
       - Published in International Journal of Computer Assisted Radiology and Surgery
