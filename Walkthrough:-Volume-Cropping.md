@@ -1,7 +1,7 @@
 # Volume Cropping
 In many cases the entire extent of a volume is not needed for processing and working with the full dimensions of the original volume may introduce problems such as increased disk usage, unnecessary computations on irrelevant anatomy, and processing difficulty/complexity due to the possibly larger number of anatomical objects (e.g. femurs, vertebra, and tibia when only the pelvis is needed).
 A volume is usually cropped according to a region of interest (ROI) in order to avoid these problems.
-The [`jhmr-crop-vol`](/tree/master/apps/image_io/crop_vol) tool takes as input a volume and an axis aligned rectangular region of interest (ROI) and outputs a cropped version of the input according to the ROI.
+The [`jhmr-crop-vol`](/tree/master/apps/image_io/crop_vol) tool takes as input a volume and an axis aligned rectangular ROI and outputs a cropped version of the input according to the ROI.
 
 ## Example
 First, create the lymph node CT volume (`lymph.nii.gz`) as described in the previous walkthrough section on [[DICOM conversion and resampling|Walkthrough:-DICOM-Conversion]].
