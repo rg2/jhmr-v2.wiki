@@ -6,5 +6,4 @@ This will enable the commands from the walkthrough to be mostly cut-and-pasted.
 
 Each program typically provides a command line interface for specifying input/output data and processing parameters.
 A general description of what each program does, along with a detailed description of the parameter flags and positional arguments may be obtained by passing the help flag (`--help` or `-h`).
-
-TODO: Discuss backends, GPUs, etc.
+If you are following this walkthrough on a machine with multiple GPUs and need to select a specific device, see the following [[page|Processing-Backends]] for details on selecting processing backends and devices.
