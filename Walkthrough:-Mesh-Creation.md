@@ -6,11 +6,11 @@ The volume may either be a label map or an image of intensities.
 This example uses the `pelvis.nii.gz` volume created as part of the [volume cropping example](../../image_io/crop_vol).
 The following command will create a surface mesh of the anatomy by implicitly creating a label map corresponding to voxels with intensities greater than 150 HU:
 ```
-jhmr-create-mesh -i --lower 150 pelvis.nii.gz pelvis_thresh_sur.ply
+xreg-create-mesh -i --lower 150 pelvis.nii.gz pelvis_thresh_sur.ply
 ```
 The output mesh can be visualized using the [show mesh tool](../show_mesh), with the following command:
 ```
-jhmr-show-mesh pelvis_thresh_sur.ply
+xreg-show-mesh pelvis_thresh_sur.ply
 ```
 A similar visualization to that below should be obtained after manually adjusting the view:
 
@@ -36,10 +36,10 @@ The pelvis, sacrum, and L5 are assigned label 1, the right femur is assigned lab
 
 A surface mesh corresponding to the pelvis segmentation may be created with the following command:
 ```
-jhmr-create-mesh pelvis_seg.nii.gz pelvis_sur.ply 1
+xreg-create-mesh pelvis_seg.nii.gz pelvis_sur.ply 1
 ```
 The following command will display the surface, which is also shown below:
 ```
-jhmr-show-mesh pelvis_sur.ply
+xreg-show-mesh pelvis_sur.ply
 ```
 ![Example 2 Pelvis Rendering](walkthrough/mesh_creation/example2_viz.png)

@@ -37,14 +37,14 @@ The corresponding FCSV file for the cut landmarks is provided [here](walkthrough
 
 The following command will create a PAO fragment on the left side of the subject:
 ```
-jhmr-pao-create-frag pelvis_seg.nii.gz pelvis_app_lands.fcsv pao_cut_lands.fcsv left - pao_cuts_seg.nii.gz pao_cut_defs.h5
+xreg-pao-create-frag pelvis_seg.nii.gz pelvis_app_lands.fcsv pao_cut_lands.fcsv left - pao_cuts_seg.nii.gz pao_cut_defs.h5
 ```
 
 The segmentation, updated to account for the fragment and cuts, is saved in `pao_cuts_seg.nii.gz` and the definition of the cutting planes is saved into `pao_cut_defs.h5`.
 
-The fragment may be visualized in 3D by either loading the segmentation into 3D Slicer or by using the [`jhmr-pao-draw-bones` tool](../draw_bones) with the following command:
+The fragment may be visualized in 3D by either loading the segmentation into 3D Slicer or by using the [`xreg-pao-draw-bones` tool](../draw_bones) with the following command:
 ```
-jhmr-pao-draw-bones pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left --cut-defs pao_cut_defs.h5
+xreg-pao-draw-bones pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left --cut-defs pao_cut_defs.h5
 ```
 This should bring up an interactive display similar to the two screenshots below:
 
@@ -56,12 +56,12 @@ This example demonstrates the ability of this tool to create random sets of PAO 
 A large collection of random fragment shapes is useful for conducting simulation studies related to PAO applications.
 The cuts computed in the previous example are used in this example as input using the following command:
 ```
-jhmr-pao-create-frag pelvis_seg.nii.gz pelvis_app_lands.fcsv pao_cut_defs.h5 left - pao_cuts_seg_batch pao_cut_defs_batch --batch 5 --add-noise-planes --use-normal-dist-plane-noise -v
+xreg-pao-create-frag pelvis_seg.nii.gz pelvis_app_lands.fcsv pao_cut_defs.h5 left - pao_cuts_seg_batch pao_cut_defs_batch --batch 5 --add-noise-planes --use-normal-dist-plane-noise -v
 ```
 This command creates five new PAO fragments by applying random transformations to the cutting planes.
 One of the updated planes may now be visualized:
 ```
-jhmr-pao-draw-bones pao_cuts_seg_batch_000.nii.gz pelvis_app_lands.fcsv left --cut-defs pao_cut_defs_batch_000.h5
+xreg-pao-draw-bones pao_cuts_seg_batch_000.nii.gz pelvis_app_lands.fcsv left --cut-defs pao_cut_defs_batch_000.h5
 ```
 ![Example 2 Cuts Display](walkthrough/pao_planning/example_2_cuts_viz.png)
 

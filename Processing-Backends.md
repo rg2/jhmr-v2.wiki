@@ -48,13 +48,13 @@ We could therefore set the `CUDA_VISIBLE_DEVICES` environment variable to `2` an
 For example, in bash shell:
 ```
 export CUDA_VISIBLE_DEVICES=2
-jhmr-hip-surg-pelvis-single-view-regi-2d-3d <other program arguments and flags>
+xreg-hip-surg-pelvis-single-view-regi-2d-3d <other program arguments and flags>
 ```
 
 ## Other Devices (Including NVIDIA)
 A specific device may also be set by passing an identifier string using the `ocl-id` flag.
 Towards the end of each program's help message prints a list of valid identifier strings.
-For example, a portion of the help message for the `jhmr-hip-surg-pelvis-single-view-regi-2d-3d` program running on a Late 2013 MacBook Pro is listed below:
+For example, a portion of the help message for the `xreg-hip-surg-pelvis-single-view-regi-2d-3d` program running on a Late 2013 MacBook Pro is listed below:
 ```
 ...
 
@@ -80,13 +80,13 @@ For example, a portion of the help message for the `jhmr-hip-surg-pelvis-single-
 ```
 The following command will use the integrated Intel GPU:
 ```
-jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id IrisPro <other program arguments and flags>
+xreg-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id IrisPro <other program arguments and flags>
 ```
 The following command will use the discrete NVIDIA GPU:
 ```
-jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id GeForceGT750M <other program arguments and flags>
+xreg-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id GeForceGT750M <other program arguments and flags>
 ```
 The following command will use the CPU, but using the OpenCL backend not the generic CPU backend:
 ```
-jhmr-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id "Intel(R)Core(TM)i7-4850HQCPU@2.30GHz" <other program arguments and flags>
+xreg-hip-surg-pelvis-single-view-regi-2d-3d --ocl-id "Intel(R)Core(TM)i7-4850HQCPU@2.30GHz" <other program arguments and flags>
 ```

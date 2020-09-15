@@ -8,7 +8,7 @@ Optionally, some debug information is also written which is useful for determini
 The tool requires the following information as input:
   * 3D volume of the object to be registered (stored in an ITK compatible file format, such as NIFTY/`.nii`/`.nii.gz`)
   * 3D landmarks of the object to be registered (stored in FCSV format (`.fcsv`))
-  * A 2D view along with 2D landmarks (stored in the JHMR projection data format which was used in [previous examples](../pao/create_synthetic_fluoro))
+  * A 2D view along with 2D landmarks (stored in the XREG projection data format which was used in [previous examples](../pao/create_synthetic_fluoro))
 
 The following information is optional input:
   * 3D segmentation of the object to be registered - this is used to mask the object in the input volume file and tightly crop about it (stored in an ITK compatible file format, such as NIFTY/`.nii`/`.nii.gz`)
@@ -40,7 +40,7 @@ The 2D landmarks may also be annotated using 3D Slicer.
 In order to perform this annotation, the projection must be extracted from the projection data HDF5 file into a format recognized by 3D Slicer, such as NIFTY.
 The [following command](../../image_io/extract_nii_from_proj_data) will extract the first projection from HDF5 projection file (`example1_1_pd_003.h5`) into an output NIFTY file (`example1_1_pd_003_proj_000.nii.gz`):
 ```
-jhmr-proj-data-extract-nii -v example1_1_pd_003.h5 example1_1_pd_003_proj 0
+xreg-proj-data-extract-nii -v example1_1_pd_003.h5 example1_1_pd_003_proj 0
 ```
 The landmarks may be annotated by opening the NIFTY file in 3D Slicer as demonstrated below:
 
@@ -50,11 +50,11 @@ Note that `FH-l` was not annotated because it has been rigidly transformed separ
 An example of these annotations is given in [this FCSV file](walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_0_lands.fcsv).
 These landmarks may be added back into the projection HDF5 file using the [following command](../../image_io/add_lands_to_proj_data):
 ```
-jhmr-add-lands-to-proj-data -v example1_1_pd_003.h5 example1_1_pd_003_proj_0_lands.fcsv
+xreg-add-lands-to-proj-data -v example1_1_pd_003.h5 example1_1_pd_003_proj_0_lands.fcsv
 ```
 The addition of the landmarks may be verified using the [remap and tile tool](../../image_io/remap_and_tile_proj_data):
 ```
-jhmr-remap-tile-proj-data example1_1_pd_003.h5 -o -p 0 -d 0.25 example1_1_pd_003_proj_0_w_lands.png
+xreg-remap-tile-proj-data example1_1_pd_003.h5 -o -p 0 -d 0.25 example1_1_pd_003_proj_0_w_lands.png
 ```
 This should output an image similar to the following, with yellow circles indicating the locations of the annotated landmarks:
 
@@ -62,7 +62,7 @@ This should output an image similar to the following, with yellow circles indica
 
 The following command will now run the registration:
 ```
-jhmr-hip-surg-pelvis-single-view-regi-2d-3d pelvis.nii.gz pelvis_regi_2d_3d_lands.fcsv example1_1_pd_003.h5 regi_pose_example1_1_pd_003_proj0.h5 regi_debug_example1_1_pd_003_proj0_w_seg.h5 -s pelvis_seg.nii.gz
+xreg-hip-surg-pelvis-single-view-regi-2d-3d pelvis.nii.gz pelvis_regi_2d_3d_lands.fcsv example1_1_pd_003.h5 regi_pose_example1_1_pd_003_proj0.h5 regi_debug_example1_1_pd_003_proj0_w_seg.h5 -s pelvis_seg.nii.gz
 ```
 This command uses the `-s` flag to pass the 3D pelvis segmentation and mask out non-pelvis structures, such as the femurs, soft-tissues, vertebra and air, from the input volume.
 The estimated pose of the pelvis is saved in `regi_pose_example1_1_pd_003_proj0.h5` and some debug information will be written in `regi_debug_example1_1_pd_003_proj0_w_seg.h5`.
@@ -74,12 +74,12 @@ Using the registration, [the scene visualization tool](../../image_io/draw_xray_
 
 The following command was used to start the visualization tool:
 ```
-jhmr-draw-xray-scene example1_1_pd_003.h5 -p 0 pelvis.stl regi_pose_example1_1_pd_003_proj0.h5 -i --bg-color 1 1 1 --mesh-color-bone
+xreg-draw-xray-scene example1_1_pd_003.h5 -p 0 pelvis.stl regi_pose_example1_1_pd_003_proj0.h5 -i --bg-color 1 1 1 --mesh-color-bone
 ```
 
 The debug information may now be used to create a video visualization of the registration processing using the [registration replay tool](../../image_io/regi2d3d_replay):
 ```
-jhmr-regi2d3d-replay regi_debug_example1_1_pd_003_proj0_w_seg.h5 --video-fps 10 --proj-ds 0.5
+xreg-regi2d3d-replay regi_debug_example1_1_pd_003_proj0_w_seg.h5 --video-fps 10 --proj-ds 0.5
 ```
 
 The `video-fps` flag indicates the desired framerate (10) for the output videos and the `proj-ds` flag indicates that the output videos should have 2D dimensions downsampled to be one half of the original dimensions of the projection data.

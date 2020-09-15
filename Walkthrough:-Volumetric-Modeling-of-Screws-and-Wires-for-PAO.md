@@ -22,7 +22,7 @@ An example of this modified segmentation in 3D Slicer is shown in the following 
 
 Assuming that the insertion mask is saved as `pelvis_left_insertion_labels.nii.gz`, the following command will create a new volume with inserted K-wires:
 ```
-jhmr-pao-add-screw-kwires-to-vol -v --super-sample 2 pao_vol.nii.gz pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left test_pao_frag_0.h5 pelvis_left_insertion_labels.nii.gz pao_vol_with_kwire.nii.gz --p-two 1 --p-wire 1
+xreg-pao-add-screw-kwires-to-vol -v --super-sample 2 pao_vol.nii.gz pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left test_pao_frag_0.h5 pelvis_left_insertion_labels.nii.gz pao_vol_with_kwire.nii.gz --p-two 1 --p-wire 1
 ```
 
 The updated volume may be visualized in 3D Slicer as demonstrated by the following screenshot:
@@ -34,7 +34,7 @@ This example requires the same input data as the previous example, but differs i
 The use of screws simulates a permanent fixation.
 The following command is used:
 ```
-jhmr-pao-add-screw-kwires-to-vol -v --super-sample 2 pao_vol.nii.gz pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left test_pao_frag_0.h5 pelvis_left_insertion_labels.nii.gz pao_vol_with_screws.nii.gz --p-two 0 --p-wire 0
+xreg-pao-add-screw-kwires-to-vol -v --super-sample 2 pao_vol.nii.gz pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left test_pao_frag_0.h5 pelvis_left_insertion_labels.nii.gz pao_vol_with_screws.nii.gz --p-two 0 --p-wire 0
 ```
 An example 3D Slicer visualization is given by the following screenshot:
 

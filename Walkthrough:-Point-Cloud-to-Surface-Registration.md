@@ -50,7 +50,7 @@ Use the "harden" transform button on the fiducials and save the intraoperative l
 
 We are now ready to run the ICP registration:
 ```
-jhmr-sur-regi pelvis_sur.ply pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 --mesh-lands pelvis_preop_lands.fcsv --pts-lands pelvis_intraop_lands.fcsv
+xreg-sur-regi pelvis_sur.ply pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 --mesh-lands pelvis_preop_lands.fcsv --pts-lands pelvis_intraop_lands.fcsv
 ```
 The output registration transform will be saved as `pelvis_regi.h5`.
 Passing the verbose flag (`-v`) will enable printing of some other diagnostic information of the method, of which an example snippet is listed below:
@@ -150,7 +150,7 @@ exiting...
 
 Now transform the intraoperative point cloud using the registration transformation:
 ```
-jhmr-xform-fcsv pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 pelvis_intraop_point_cloud_regi.fcsv
+xreg-xform-fcsv pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 pelvis_intraop_point_cloud_regi.fcsv
 ```
 This transformed point cloud may then be loaded into 3D Slicer and overlaid on the bone surface, shown below:
 
