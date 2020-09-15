@@ -3,7 +3,8 @@
 1. [Introduction](#introduction)
 2. [Walkthrough](#walkthrough)
 3. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-4. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
+4. [File Formats](#file-formats)
+5. [Code and Programs for Related Publications](#code-and-programs-for-related-publications)
 
 # Introduction
 This wiki is intended to help people use the xReg repository, ranging from basic usage of the compiled executables to more advanced topics, such as using xReg as a library in order to provide new capabilities.
@@ -49,6 +50,13 @@ Help generate this section by asking some questions via the repository [issues p
     - The xReg library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
 7. I would like to add my own similarity metric (or ray caster, etc.) for 2D/3D registration, what is the best way to do this? 
     - The typical way to accomplish this is to create a new class that inherits from an appropriate CPU or OpenCL base class. Additional information for extending the library is provided [[here|Extending-the-Library]].
+
+# File Formats
+TODO. Discuss file formats:
+  * volume data (.nii.gz)
+  * rigid transform data (.h5 ITK format)
+  * landmark annotations (.fcsv Slicer format)
+  * projection data (.h5 XREG format)
 
 # Code and Programs for Related Publications
 The xReg library and supporting executables have been used for research leading to various publications.
