@@ -42,7 +42,7 @@ xreg-pao-create-frag pelvis_seg.nii.gz pelvis_app_lands.fcsv pao_cut_lands.fcsv 
 
 The segmentation, updated to account for the fragment and cuts, is saved in [`pao_cuts_seg.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg.nii.gz) and the definition of the cutting planes is saved into [`pao_cut_defs.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs.h5).
 
-The fragment may be visualized in 3D by either loading the segmentation into 3D Slicer or by using the [`xreg-pao-draw-bones` tool](../tree/master/apps/hip_surgery/pao/draw_bones) with the following command:
+The fragment may be visualized in 3D by either loading the segmentation into 3D Slicer or by using the [`xreg-pao-draw-bones`](../tree/master/apps/hip_surgery/pao/draw_bones) tool with the following command:
 ```
 xreg-pao-draw-bones pao_cuts_seg.nii.gz pelvis_app_lands.fcsv left --cut-defs pao_cut_defs.h5
 ```
