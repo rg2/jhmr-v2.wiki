@@ -41,6 +41,7 @@ Walkthrough Outline:
   5. Intraoperative 2D/3D (fluoroscopy/CT) registration
       1. [[Single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
       2. [[Multiple-view pelvis/femur/PAO fragment registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
+  6. [[Walkthrough Data|Walkthrough:-Data]]
 
 # Frequently Asked Questions (FAQ)
 Help generate this section by asking some questions via the repository [issues page](../issues), [email](mailto:grupp@jhu.edu), or [twitter](https://twitter.com/robgrupp)!
