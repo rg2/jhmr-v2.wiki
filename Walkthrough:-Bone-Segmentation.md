@@ -1,4 +1,4 @@
-This example demonstrates how to use the bone segmentation software created by Marcel Krčah for his ISBI 2011 paper.
+This example demonstrates how to use the bone segmentation software created by Marcel Krčah for his [ISBI 2011 paper](http://ieeexplore.ieee.org/document/5872823/).
 The source code is available on GitHub [here](https://github.com/mkrcah/bone-segmentation) and may be compiled using a standard CMake configure/build process (similar to that used to build xReg).
 The segmentation software will be invoked to create a label map of the bone structures in the [`pelvis.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz) volume created from the [[cropping example|Walkthrough:-Volume-Cropping]].
 
