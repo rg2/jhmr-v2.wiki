@@ -14,6 +14,8 @@ This section outlines a walkthrough, or tutorial, of the basic functionality of 
 All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), derived by processing the TCIA data, simulating new data, or some combination therein.
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
 
+A basic understanding of [3D Slicer](https://www.slicer.org) assumed, since it is used to perform basic annotations of landmarks and visualization of intensity volumes and label maps. Some tutorials on 3D Slicer are found [here](https://www.slicer.org/wiki/Documentation/4.10/Training).
+
 The walkthrough provides examples of calling the executable programs and does not delve into lower-level usage of xReg as a library.
 Users that wish to use, or modify, the xReg library should also examine the appropriate source code as they proceed through the walkthrough.
 
