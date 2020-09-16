@@ -23,7 +23,7 @@ A basic understanding of [3D Slicer](https://www.slicer.org) assumed, since it i
 The walkthrough provides examples of calling the executable programs and does not delve into lower-level usage of xReg as a library.
 Users that wish to use, or modify, the xReg library should also examine the appropriate source code as they proceed through the walkthrough.
 
-Walkthrough Outline:
+### Walkthrough Outline:
   1. [[Obtaining the tools|Walkthrough:-Obtaining-the-Tools]]
   2. Preoperative planning
       1. [[DICOM conversion and resampling|Walkthrough:-DICOM-Conversion]]
