@@ -19,3 +19,18 @@ The hierarchy used for storing projection data in HDF5 format is shown below:
     * The name of each dataset indicates the landmark name and each value is a 2D point representing the sub-pixel location of the landmark. Each 2D point is represented as a 2x1 matrix of 32-bit floating point values, with the first element (e.g. x) storing the pixel column and the second element (e.g. y) storing the pixel row. For example, a dataset named `GSN-l` will represent the left greater sciatic notch and the 2x1 matrix indicates its projected location in the 2D image.
 
 # Projective Coordinate Frames
+* "origin-at-focal-pt-det-neg-z" (the default option in xReg)
+  * The origin is located at the X-ray source,
+  * The X-axis is oriented according to increasing columns in the image plane,
+  * The Y-axis is oriented according to increasing rows in the image plane,
+  * The Z-axis is orthogonal to the image plane and points towards the X-ray source.
+  * This is sometimes referred to as OpenGL style.
+* "origin-at-focal-pt-det-pos-z"
+  * Similar to "origin-at-focal-pt-det-neg-z," except that the direction of the Z-axis is flipped to point away from the X-ray source. In order to remain right-handed, the Y-axis is also flipped, but is still oriented according to increasing rows in the image plane.
+* "origin-on-det"
+  * This places the origin on the detector,
+  * The Z-axis is orthogonal to the image plane and pointing towards the X-ray source,
+  * The X-axis is oriented according to increasing columns in the image plane,
+  * The Y-axis is oriented according to increasing rows in the image plane.
+
+An illustration of the "origin-at-focal-pt-det-neg-z" coordinate frame layout is given below:
