@@ -11,8 +11,11 @@ This wiki is intended to help people use the xReg repository, ranging from basic
 
 # Walkthrough
 This section outlines a walkthrough, or tutorial, of the basic functionality of the xReg software and how it may be applied to solve common  computer assisted surgery workflow tasks, ranging from preoperative planning to intraoperative navigation.
-All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), data derived by processing the data available online, simulating new data, or some combination therein.
+All data used in the workflow is either obtained from freely available online sources, such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net), derived by processing the TCIA data, simulating new data, or some combination therein.
 Links to all of the derived and simulated data files are provided [[here|Walkthrough:-Data]].
+
+The walkthrough provides examples of calling the executable programs and does not delve into lower-level usage of xReg as a library.
+Users that wish to use, or modify, the xReg library should also examine the appropriate source code as they proceed through the walkthrough.
 
 Walkthrough Outline:
   1. [[Obtaining the tools|Walkthrough:-Obtaining-the-Tools]]
