@@ -55,11 +55,11 @@ Help generate this section by asking some questions via the repository [issues p
     - The typical way to accomplish this is to create a new class that inherits from an appropriate CPU or OpenCL base class. Additional information for extending the library is provided [[here|Extending-the-Library]].
 
 # File Formats
-TODO. Discuss file formats:
-  * volume data (.nii.gz)
-  * rigid transform data (.h5 ITK format)
-  * landmark annotations (.fcsv Slicer format)
-  * projection data (.h5 XREG format)
+xReg uses several different file formats to store data:
+  * Projection data (2D images and metadata) is stored in an HDF5 file (`.h5`) with a layout specific to the xReg library. Using HDF5 also allows arbitrary metadata to be bundled with the flexibility to add and remove fields. Multiple projections may be stored per file. Details on the layout are provided [[here|Projection-Data-HDF5-File]]. The image data must be [extracted](../tree/master/apps/image_io/extract_nii_from_proj_data) into another file format in order to load the image data into another application, such as 3D Slicer. 
+  * Other image data is stored in the [NIFTI](https://nifti.nimh.nih.gov) file format (`.nii` or `.nii.gz`). xReg uses NIFTI files for intensity images/volumes, label maps, and deformation fields. NIFTI is not used for storing projection data as it does not have fields for projection metadata and cannot store multiple images each with different metadata. NIFTI has the advantage of being recognized by many other applications, such as 3D Slicer, ITK Snap, and MITK workbench.
+  * Rigid transformations are stored in HDF5 files (`.h5`) using a layout specified by ITK. These are also loadable by 3D Slicer, but may need to be inverted after loading.
+  * Landmark annotations are stored in 3D Slicer's [FCSV](https://www.slicer.org/wiki/Modules:Fiducials-Documentation-3.4) file format. This allows annotations made in 3D Slicer to be easily used by the xReg library and programs. As FCSV files saved by 3D Slicer use the RAS coordinate frame, all xReg programs will perform an RAS to LPS conversion unless specified by the user.
 
 # Code and Programs for Related Publications
 The xReg library and supporting executables have been used for research leading to various publications.
