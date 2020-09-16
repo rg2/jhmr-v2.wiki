@@ -34,3 +34,4 @@ The hierarchy used for storing projection data in HDF5 format is shown below:
   * The Y-axis is oriented according to increasing rows in the image plane.
 
 An illustration of the "origin-at-focal-pt-det-neg-z" coordinate frame layout is given below:
+![Projective Frame](images/example_projection_frame.png)
