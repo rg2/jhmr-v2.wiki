@@ -15,11 +15,12 @@ Some of these files may differ from the files created independently on your mach
   * Used in [[bone segmentation|Walkthrough:-Bone-Segmentation]], [[mesh creation|Walkthrough:-Mesh-Creation]], [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]], [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [pelvis_seg.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/bone_segmentation/pelvis_seg.nii.gz): Bone segmentation of `pelvis.nii.gz`.
   * Created in [[bone segmentation|Walkthrough:-Bone-Segmentation]]
-  * Used in [[mesh creation|Walkthrough:-Mesh-Creation]], [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Used in [[mesh creation|Walkthrough:-Mesh-Creation]], [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]], [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [pelvis_thresh_sur.ply](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/mesh_creation/pelvis_thresh_sur.ply): Surface mesh created from basic HU thresholding
   * Created in [[mesh creation|Walkthrough:-Mesh-Creation]]
 * [pelvis_sur.ply](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/mesh_creation/pelvis_sur.ply): Surface mesh of the pelvis created using `pelvis_seg.nii.gz `
   * Created in [[mesh creation|Walkthrough:-Mesh-Creation]]
+  * Used in [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]], [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
 * [pelvis_app_lands.fcsv](walkthrough/pao_planning/pelvis_app_lands.fcsv): Landmarks used to define the anterior pelvic plane (APP) of the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
   * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cut_lands.fcsv](walkthrough/pao_planning/pao_cut_lands.fcsv): Landmarks used to define bilateral PAO plans for the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
