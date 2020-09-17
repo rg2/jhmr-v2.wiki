@@ -43,10 +43,12 @@ Some of these files may differ from the files created independently on your mach
   * Used in [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [pao_vol.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_pao_adjustments/pao_vol.nii.gz)
   * Created in [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]]
+  * Used in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [pelvis_left_insertion_labels.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pelvis_left_insertion_labels.nii.gz)
-  * Created in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
+  * Created and used in in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [pao_vol_with_kwire.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pao_vol_with_kwire.nii.gz)
   * Created in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
+  * Used in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [pao_vol_with_screws.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pao_vol_with_screws.nii.gz)
   * Created in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [example1_1_pd_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_1_pd_003.h5)
