@@ -70,6 +70,14 @@ Some of these files may differ from the files created independently on your mach
   * Created and used in [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]]
 * [pelvis_intraop_point_cloud_regi.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_point_cloud_regi.fcsv)
   * Created and used in [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]]
+* [pelvis_regi_2d_3d_lands.fcsv](walkthrough/single_view_pelvis_regi/pelvis_regi_2d_3d_lands.fcsv)
+  * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
+* [example1_1_pd_003_proj_000.nii.gz](example1_1_pd_003_proj_000.nii.gz)
+  * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
+* [example1_1_pd_003_proj_0_lands.fcsv](walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_0_lands.fcsv)
+  * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
+* [example1_1_pd_003.h5](example1_1_pd_003.h5) (after inserting landmarks from `example1_1_pd_003_proj_0_lands.fcsv`)
+  * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
 
 # References
 * All of the non-derived data in the walkthrough was obtained from [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net):
