@@ -53,20 +53,21 @@ Some of these files may differ from the files created independently on your mach
   * Created in [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [example1_1_pd_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_1_pd_003.h5)
   * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Used in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]], [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [example1_1_pose_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_1_pose_003.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [pao_w_kwire_mesh.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/pao_w_kwire_mesh.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example1_2_pd_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_2_pd_003.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example1_2_pose_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_2_pose_003.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example1_3_pd_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_3_pd_000.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [Pelvic-Ref-007_00_app_lands.fcsv](walkthrough/simulated_fluoroscopy/Pelvic-Ref-007_00_app_lands.fcsv)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example2_pd_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example2_pd_000.h5)
-  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+  * Created and used  in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [pelvis_preop_lands.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_preop_lands.fcsv)
   * Created and used in [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]]
 * [pelvis_intraop_lands.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_lands.fcsv)
