@@ -38,7 +38,7 @@ An example of these annotations is given in [this FCSV file](walkthrough/single_
 
 The 2D landmarks may also be annotated using 3D Slicer.
 In order to perform this annotation, the projection must be extracted from the projection data HDF5 file into a format recognized by 3D Slicer, such as NIFTI.
-The [`xreg-proj-data-extract-nii`](../tree/master/apps/image_io/extract_nii_from_proj_data) tool will extract the first projection from HDF5 projection file (`example1_1_pd_003.h5`) into an output NIFTI file (`example1_1_pd_003_proj_000.nii.gz`):
+The [`xreg-proj-data-extract-nii`](../tree/master/apps/image_io/extract_nii_from_proj_data) tool will extract the first projection from HDF5 projection file (`example1_1_pd_003.h5`) into an output NIFTI file ([`example1_1_pd_003_proj_000.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_000.nii.gz)):
 ```
 xreg-proj-data-extract-nii -v example1_1_pd_003.h5 example1_1_pd_003_proj 0
 ```
@@ -52,7 +52,7 @@ These landmarks may be added back into the projection HDF5 file using the [`xreg
 ```
 xreg-add-lands-to-proj-data -v example1_1_pd_003.h5 example1_1_pd_003_proj_0_lands.fcsv
 ```
-The addition of the landmarks may be verified using the [`xreg-remap-tile-proj-data`](../tree/master/apps/image_io/remap_and_tile_proj_data) tool:
+The updated file may be found [here](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/single_view_pelvis_regi/example1_1_pd_003.h5) and the addition of the landmarks may be verified using the [`xreg-remap-tile-proj-data`](../tree/master/apps/image_io/remap_and_tile_proj_data) tool:
 ```
 xreg-remap-tile-proj-data example1_1_pd_003.h5 -o -p 0 -d 0.25 example1_1_pd_003_proj_0_w_lands.png
 ```
