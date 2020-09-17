@@ -30,14 +30,17 @@ Some of these files may differ from the files created independently on your mach
   * Created and used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cuts_seg.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg.nii.gz)
   * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]], [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [pao_cut_defs_batch_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs_batch_000.h5)
-  * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Created and used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cuts_seg_batch_000.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg_batch_000.nii.gz)
-  * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Created and used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [test_pao_frag_0.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_frag_0.h5)
   * Created in [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]]
+  * Used in [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [test_pao_femur_0.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_femur_0.h5)
   * Created in [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]]
+  * Used in [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]]
 * [pao_vol.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_pao_adjustments/pao_vol.nii.gz)
   * Created in [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]]
 * [pelvis_left_insertion_labels.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pelvis_left_insertion_labels.nii.gz)
