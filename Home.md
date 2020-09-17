@@ -60,6 +60,8 @@ Help generate this section by asking some questions via the repository [issues p
     - The xReg library is most easily incorporated using standard CMake practices, such as `add_subdirectory()` and `find_package()`. See [[this page|Adding-to-Other-Software]] for more details.
 7. I would like to add my own similarity metric (or ray caster, etc.) for 2D/3D registration, what is the best way to do this? 
     - The typical way to accomplish this is to create a new class that inherits from an appropriate CPU or OpenCL base class. Additional information for extending the library is provided [[here|Extending-the-Library]].
+8. What's up with the non-trivial extrinsic transformation in most of the example projection data?
+    - This matrix represents a transformation to a coordinate frame that has an origin and X-axis set to mimic orbital rotations of a [Siemens CIOS Fusion C-arm](https://www.siemens-healthineers.com/en-us/surgical-c-arms-and-navigation/mobile-c-arms/cios-fusion). This is convenient for modeling the non-isocentric rotations of the CIOS Fusion.
 
 # File Formats
 xReg uses several different file formats to store data:
