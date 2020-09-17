@@ -17,7 +17,7 @@ The following information is optional input:
 A comprehensive listing of the program's usage may be obtained by passing `-h` or `--help`.
 
 ## Example: Single-View Pelvis Registration
-This example picks up from [[example 1 of the synthetic fluorocopy tool|Walkthrough:-Simulated-Fluoroscopy]] and will require the resampled CT intensity file of the pelvis before osteotomy ([`pelvis.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz)), the segmentation of the pelvis before osteotomy ([`pelvis_seg.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/bone_segmentation/pelvis_seg.nii.gz)), and the first view of the fourth simulated orbit ([`example1_1_pd_003.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_1_pd_003.h5)).
+This example picks up from [[example 1 of the synthetic fluorocopy tool|Walkthrough:-Simulated-Fluoroscopy#example-1]] and will require the resampled CT intensity file of the pelvis before osteotomy ([`pelvis.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz)), the segmentation of the pelvis before osteotomy ([`pelvis_seg.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/bone_segmentation/pelvis_seg.nii.gz)), and the first view of the fourth simulated orbit ([`example1_1_pd_003.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_1_pd_003.h5)).
 The pelvis will be registered to the first view of the simulated projections.
 
 As shown below, the 3D landmarks required for the paired point registration are annotated using 3D Slicer:
