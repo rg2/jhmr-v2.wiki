@@ -1,12 +1,12 @@
 # Point Cloud to Surface Registration
-This tool performs a registration between a point cloud and a surface using the iterative most-likely point (ICP) approach.
+The [`xreg-sur-regi`](../tree/master/apps/mesh/sur_regi) tool performs a registration between a point cloud and a surface using the iterative most-likely point (ICP) approach.
 The method optimizes over a rigid tranformation, but may also attempt to recover scale.
 ICP is intialized using the identity transformation by default, but two FCSV files may be provided in order to perform a paired-point registration to provide a better initialization.
 A KD-Tree of the surface is constructed in order to efficiently perform closest-point lookups.
 
 ## Example
 This example will simulate the case of an intraoperative registration of the pelvis by digitizing points on the pelvis surface with a tracked tool.
-The `pelvis.nii.gz` volume created in the [crop volume example](../../image_io/crop_vol) and the `pelvis_sur.ply` mesh created in the [create mesh example](../create_mesh) will be reused in this example.
+The[`pelvis.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz) volume created in the [[volume cropping example|Walkthrough:-Volume-Cropping]] and the [`pelvis_sur.ply`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/mesh_creation/pelvis_sur.ply) mesh created in the [[mesh creation example|Walkthrough:-Mesh-Creation]] will be reused in this example.
 
 First, load the pelvis volume into 3D Slicer and launch a volume rendering with a threshold displaying the bone surface.
 Next, use the fiducials module (point picker) to identify the following bilateral landmarks:
@@ -18,7 +18,7 @@ The following screenshot demonstrates this process:
 
 ![Example Pelvis Preop Landmarks](walkthrough/point_cloud_to_surface_regi/example_preop_lands.png)
 
-Save this FCSV file as `pelvis_preop_lands.fcsv` (an example is [here](walkthrough/point_cloud_to_surface_regi/pelvis_preop_lands.fcsv)).
+Save this FCSV file as [`pelvis_preop_lands.fcsv`](walkthrough/point_cloud_to_surface_regi/pelvis_preop_lands.fcsv).
 These will simulate preoperatively identified landmarks that will be useful for initializing an intraoperative ICP registration.
 
 Next, we shall simulate the process of digitizing these landmarks intraoperatively for a surgery on the left side.
@@ -52,7 +52,7 @@ We are now ready to run the ICP registration:
 ```
 xreg-sur-regi pelvis_sur.ply pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 --mesh-lands pelvis_preop_lands.fcsv --pts-lands pelvis_intraop_lands.fcsv
 ```
-The output registration transform will be saved as `pelvis_regi.h5`.
+The output registration transform will be saved as [`pelvis_regi.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/point_cloud_to_surface_regi/pelvis_regi.h5).
 Passing the verbose flag (`-v`) will enable printing of some other diagnostic information of the method, of which an example snippet is listed below:
 ```
 reading mesh from disk...
@@ -152,6 +152,6 @@ Now transform the intraoperative point cloud using the registration transformati
 ```
 xreg-xform-fcsv pelvis_intraop_point_cloud.fcsv pelvis_regi.h5 pelvis_intraop_point_cloud_regi.fcsv
 ```
-This transformed point cloud may then be loaded into 3D Slicer and overlaid on the bone surface, shown below:
+This transformed point cloud, [`pelvis_intraop_point_cloud_regi.fcsv`](walkthrough/point_cloud_to_surface_regi/pelvis_intraop_point_cloud_regi.fcsv), may then be loaded into 3D Slicer and overlaid on the bone surface, shown below:
 
 ![Example Pelvis Regi. Point Cloud](walkthrough/point_cloud_to_surface_regi/example_intraop_regi.png)
