@@ -85,7 +85,8 @@ Some of these files may differ from the files created independently on your mach
 * [example1_1_pd_003_proj_0_lands.fcsv](walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_0_lands.fcsv)
   * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
 * [example1_1_pd_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/single_view_pelvis_regi/example1_1_pd_003.h5) (after inserting landmarks from `example1_1_pd_003_proj_0_lands.fcsv`)
-  * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
+  * Created in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
+  * Used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 
 # References
 * All of the non-derived data in the walkthrough was obtained from [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net):
