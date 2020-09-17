@@ -44,6 +44,8 @@ Some of these files may differ from the files created independently on your mach
   * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example1_3_pd_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example1_3_pd_000.h5)
   * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
+* [Pelvic-Ref-007_00_app_lands.fcsv](walkthrough/simulated_fluoroscopy/Pelvic-Ref-007_00_app_lands.fcsv)
+  * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [example2_pd_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_fluoroscopy/example2_pd_000.h5)
   * Created in [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]]
 * [pelvis_preop_lands.fcsv](walkthrough/point_cloud_to_surface_regi/pelvis_preop_lands.fcsv)
