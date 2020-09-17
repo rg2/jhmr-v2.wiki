@@ -12,7 +12,7 @@ Some of these files may differ from the files created independently on your mach
   * Created and used in [[volume cropping|Walkthrough:-Volume-Cropping]]
 * [pelvis.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volume_cropping/pelvis.nii.gz): Cropped version of `lymph.nii.gz` about the pelvis using [R.acsv](walkthrough/volume_cropping/R.acsv).
   * Created in [[volume cropping|Walkthrough:-Volume-Cropping]]
-  * Used in [[bone segmentation|Walkthrough:-Bone-Segmentation]], [[mesh creation|Walkthrough:-Mesh-Creation]]
+  * Used in [[bone segmentation|Walkthrough:-Bone-Segmentation]], [[mesh creation|Walkthrough:-Mesh-Creation]], [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]], [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [pelvis_seg.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/bone_segmentation/pelvis_seg.nii.gz): Bone segmentation of `pelvis.nii.gz`.
   * Created in [[bone segmentation|Walkthrough:-Bone-Segmentation]]
   * Used in [[mesh creation|Walkthrough:-Mesh-Creation]], [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
