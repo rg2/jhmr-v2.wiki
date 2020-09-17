@@ -110,7 +110,7 @@ xreg-pao-create-synth-fluoro -v Pelvic-Ref-007_00.nii.gz Pelvic-Ref-007_00_app_l
 
 The appearance may be inspected using the remap tool:
 ```
-xreg-remap-tile-proj-data example2_pd_000.h5 example2_pd_000.png --flip-rows --flip-cols -d 0.25 -b 1
+xreg-remap-tile-proj-data example2_pd_000.h5 example2_pd_000.png -d 0.25 -b 1
 ```
 
 ![Example 2 Simulated Fluoroscopy](walkthrough/simulated_fluoroscopy/example2_pd_000.png)
