@@ -13,7 +13,6 @@ Data created as part of the following examples will be used as input to this exa
   * The [`pao_vol.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_pao_adjustments/pao_vol.nii.gz) volume created in the [[PAO volume example|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]]
   * The fragment created in the [[first example for PAO fragment creation|Walkthrough:-PAO-Planning#example-1]]
     * [`pao_cuts_seg.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg.nii.gz)
-    * [`pao_cut_defs.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs.h5)
   * A random movement of the fragment and femur from the example on [[random PAO fragment and femur movements|Walkthrough:-Simulated-PAO-Adjustments]]
     * [`test_pao_frag_0.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_frag_0.h5)
     * [`test_pao_femur_0.h5`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/simulated_pao_adjustments/test_pao_femur_0.h5)
