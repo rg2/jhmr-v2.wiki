@@ -72,11 +72,11 @@ Some of these files may differ from the files created independently on your mach
   * Created and used in [[point cloud to surface registration|Walkthrough:-Point-Cloud-to-Surface-Registration]]
 * [pelvis_regi_2d_3d_lands.fcsv](walkthrough/single_view_pelvis_regi/pelvis_regi_2d_3d_lands.fcsv)
   * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
-* [example1_1_pd_003_proj_000.nii.gz](example1_1_pd_003_proj_000.nii.gz)
+* [example1_1_pd_003_proj_000.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_000.nii.gz)
   * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
 * [example1_1_pd_003_proj_0_lands.fcsv](walkthrough/single_view_pelvis_regi/example1_1_pd_003_proj_0_lands.fcsv)
   * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
-* [example1_1_pd_003.h5](example1_1_pd_003.h5) (after inserting landmarks from `example1_1_pd_003_proj_0_lands.fcsv`)
+* [example1_1_pd_003.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/single_view_pelvis_regi/example1_1_pd_003.h5) (after inserting landmarks from `example1_1_pd_003_proj_0_lands.fcsv`)
   * Created and used in [[single-view pelvis registration|Walkthrough:-Single-View-Pelvis-Registration]]
 
 # References
