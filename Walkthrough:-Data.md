@@ -25,9 +25,9 @@ Some of these files may differ from the files created independently on your mach
   * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
   * Used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]], [[PAO random adjustment|Walkthrough:-Simulated-PAO-Adjustments]], [[PAO volumetric modeling|Walkthrough:-Volumetric-Modeling-of-PAO-Adjustments]], [[screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO]], [[simulated fluoroscopy| Walkthrough:-Simulated-Fluoroscopy]], [[multi-view/multi-object registration|Walkthrough:-Multiple-View-PAO-Fragment-Registration]]
 * [pao_cut_lands.fcsv](walkthrough/pao_planning/pao_cut_lands.fcsv): Landmarks used to define bilateral PAO plans for the pelvis in `lymph.nii.gz`, `pelvis.nii.gz`, `pelvis_seg.nii.gz`
-  * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Created and used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cut_defs.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs.h5)
-  * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
+  * Created and used in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cuts_seg.nii.gz](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cuts_seg.nii.gz)
   * Created in [[PAO planning and fragment creation|Walkthrough:-PAO-Planning]]
 * [pao_cut_defs_batch_000.h5](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/pao_planning/pao_cut_defs_batch_000.h5)
