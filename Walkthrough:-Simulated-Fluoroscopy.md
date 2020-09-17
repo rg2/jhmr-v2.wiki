@@ -1,5 +1,5 @@
 # Simulation of Fluoroscopy Images During Hip Surgery
-This tool creates synthetic fluoroscopy images using geometries typically associated with hip surgery.
+The [`xreg-pao-create-synth-fluoro`](../tree/master/apps/hip_surgery/pao/create_synthetic_fluoro) tool creates synthetic fluoroscopy images using geometries typically associated with hip surgery.
 The tool will create a series of three-view collections, where each collection has an approximate AP view and two additional views at orbital rotations.
 Nominal parameters for a [Siemens CIOS Fusion C-arm](https://www.siemens-healthineers.com/en-us/surgical-c-arms-and-navigation/mobile-c-arms/cios-fusion) with 30 cm detector are used.
 Randomness is introduced by sampling the movement of the C-arm, the pose of the volume, and the detected X-ray intensities (Poisson sampling).
@@ -8,7 +8,7 @@ Although a single volume is used as input, extensions are possible that would en
 A comprehensive listing of the program's usage may be obtained by passing `-h` or `--help`.
 
 ## Example 1
-This example uses the volume (`pao_vol_with_kwire.nii.gz`) created as part of example 1 of the [screw and K-wire volumetric modeling tool](../add_screw_kwires_to_vol) for periacetabular osteotomy (PAO).
+This example uses the volume ([`pao_vol_with_kwire.nii.gz`](https://raw.githubusercontent.com/wiki/rg2/jhmr-v2/walkthrough/volumetric_modeling_screws_kwire/pao_vol_with_kwire.nii.gz)) created during [[example 1 of the screw and K-wire volumetric modeling|Walkthrough:-Volumetric-Modeling-of-Screws-and-Wires-for-PAO#example-1]] for periacetabular osteotomy (PAO).
 
 ### Default Parameters
 Run the following command to create five three-view collections using the default parameters:
@@ -16,7 +16,7 @@ Run the following command to create five three-view collections using the defaul
 xreg-pao-create-synth-fluoro -v pao_vol_with_kwire.nii.gz pelvis_app_lands.fcsv left 5 example1_1_pd example1_1_pose
 ```
 
-The fourth collection may be viewed using the [remap and tile tool](../../../image_io/remap_and_tile_proj_data) with the following command:
+The fourth collection may be viewed using the [`xreg-remap-tile-proj-data`](../tree/master/apps/image_io/remap_and_tile_proj_data) tool with the following command:
 ```
 xreg-remap-tile-proj-data example1_1_pd_003.h5 example1_1_pd_003.png -d 0.25 -b 1
 ```
@@ -24,7 +24,7 @@ An image similar to this should be produced:
 
 ![Example 1 Remap](walkthrough/simulated_fluoroscopy/example1_1_pd_003.png)
 
-The geometry of the fourth collection may also be viewed using the [X-ray scene tool](../../../image_io/draw_xray_scene) and the following command:
+The geometry of the fourth collection may also be viewed using the [`xreg-draw-xray-scene`](../tree/master/apps/image_io/draw_xray_scene) tool and the following command:
 ```
 xreg-draw-xray-scene example1_1_pd_003.h5
 ```
@@ -48,7 +48,7 @@ This should produce a visualization with views similar to the following:
 ![Example 1 X-ray Scene Image Overlay 2](walkthrough/simulated_fluoroscopy/example1_1_xray_scene_img_overlay_2.png)
 
 The X-ray scene visualization tool can also include surfaces and point clouds.
-In order to include a rendering of the volume with respect to the C-arm geometries, a surface must first be created using the [create mesh tool](../../../mesh/create_mesh) and the following command:
+In order to include a rendering of the volume with respect to the C-arm geometries, a surface must first be created using the [`xreg-create-mesh`](../tree/master/apps/mesh/create_mesh) tool and the following command:
 ```
 xreg-create-mesh -i --lower 300 pao_vol_with_kwire.nii.gz pao_w_kwire_mesh.h5
 ```
@@ -99,7 +99,7 @@ xreg-remap-tile-proj-data example1_3_pd_000.h5 example1_3_pd_000.png -d 0.25 -b 
 ## Example 2
 Due to the cropping applied to the volume used in the previous example, the some aspects of the simulated fluoroscopy are particularly unrealistic, specifically the areas concerning each femur.
 In order to demonstrate a more realistic appearance, this example simulates fluoroscopy prior to any cropping.
-The `Pelvic-Ref-007_00.nii.gz` volume created from Example 3 of the [DICOM resampler tool](../../../image_io/convert_resample_dicom) tool is used.
+The `Pelvic-Ref-007_00.nii.gz` volume created from Example 3 of the [[DICOM resampling|Walkthrough:-DICOM-Conversion]] portion of the walkthrough is used.
 
 An example of annotated APP landmarks for this volume are provided [here](walkthrough/simulated_fluoroscopy/Pelvic-Ref-007_00_app_lands.fcsv).
 
